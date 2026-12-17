@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none" role="img" aria-label="Product image unavailable">
+  <rect width="600" height="450" fill="#F1F5F9"/>
+  <rect x="220" y="135" width="160" height="130" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <path d="M250 230L285 190L315 220L335 200L355 230H250Z" fill="#DBEAFE" stroke="#4285F4" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="272" cy="172" r="10" fill="#93C5FD"/>
+  <text x="300" y="305" text-anchor="middle" fill="#6B7280" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">IT World Product Image</text>
+</svg>

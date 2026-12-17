@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard — IT World</title>
+  <meta name="description" content="Manage IT World products, pricing, and ImageKit URLs." />
+  <link rel="icon" type="image/svg+xml" href="../assets/logos/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <link rel="stylesheet" href="../css/pages/admin.css" />
+</head>
+<body style="visibility: hidden;">
+  <header class="admin-header">
+    <div class="container admin-header-inner">
+      <div class="admin-brand-group">
+        <a href="../index.html" class="brand">
+          <img src="../assets/logos/logo.svg" alt="IT World Logo" class="brand-logo" width="36" height="36" />
+          <span>IT World</span>
+        </a>
+        <span class="admin-badge">Admin Dashboard</span>
+      </div>
+
+      <div class="admin-header-actions">
+        <span id="admin-session-email" class="admin-user-pill"></span>
+        <a href="../index.html" class="btn btn-secondary btn-sm">View Store</a>
+        <button type="button" id="logout-btn" class="btn btn-danger btn-sm">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <!-- Overview Stats -->
+      <section class="stats-grid" aria-label="Dashboard Overview">
+        <div class="card stat-card">
+          <div>
+            <div class="stat-label">Total Products</div>
+            <div id="stat-total-products" class="stat-value">0</div>
+          </div>
+          <div class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+        </div>
+
+        <div class="card stat-card">
+          <div>
+            <div class="stat-label">Image Hosting</div>
+            <div class="stat-value-sm">ImageKit Manual URL</div>
+          </div>
+          <div class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <polyline points="21 15 16 10 5 21"></polyline>
+            </svg>
+          </div>
+        </div>
+
+        <div class="card stat-card">
+          <div>
+            <div class="stat-label">WhatsApp Orders</div>
+            <div class="stat-value-sm">+91-9142812150</div>
+          </div>
+          <div class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workspace Grid -->
+      <div class="dashboard-grid">
+        <!-- Add Product Form -->
+        <section class="card panel-card" aria-labelledby="add-product-heading">
+          <div class="panel-header">
+            <div>
+              <h1 id="add-product-heading" class="panel-title">Add Product</h1>
+              <p class="panel-subtitle">Upload image to ImageKit first, then paste its URL below.</p>
+            </div>
+          </div>
+
+          <form id="add-product-form" class="product-form" novalidate>
+            <div class="form-group">
+              <label for="add-name" class="form-label">Product Name</label>
+              <input
+                type="text"
+                id="add-name"
+                name="name"
+                class="form-control"
+                placeholder="e.g., Wireless Mechanical Keyboard"
+                required
+              />
+              <span class="form-error hidden" id="add-name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="add-price" class="form-label">Price (&#8377; INR)</label>
+              <input
+                type="number"
+                id="add-price"
+                name="price"
+                class="form-control"
+                placeholder="e.g., 1499"
+                min="1"
+                step="0.01"
+                required
+              />
+              <span class="form-error hidden" id="add-price-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="add-description" class="form-label">Description</label>
+              <textarea
+                id="add-description"
+                name="description"
+                rows="4"
+                class="form-control"
+                placeholder="Key features, specs, warranty, or box contents..."
+                required
+              ></textarea>
+              <span class="form-error hidden" id="add-description-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="add-image-url" class="form-label">ImageKit Image URL</label>
+              <input
+                type="url"
+                id="add-image-url"
+                name="imageUrl"
+                class="form-control"
+                placeholder="https://ik.imagekit.io/your-account/product.jpg"
+                required
+              />
+              <span class="form-help">Paste the public image URL copied from ImageKit.</span>
+              <span class="form-error hidden" id="add-image-url-error"></span>
+            </div>
+
+            <div class="image-preview-box">
+              <img
+                id="add-image-preview"
+                src="../assets/images/placeholder-product.svg"
+                alt="Image URL preview"
+                class="image-preview-thumb"
+              />
+              <span class="image-preview-text">Live preview updates when you paste a valid image URL.</span>
+            </div>
+
+            <button type="submit" id="add-submit-btn" class="btn btn-primary btn-block">
+              Add Product
+            </button>
+          </form>
+        </section>
+
+        <!-- Manage Products -->
+        <section class="card panel-card" aria-labelledby="manage-products-heading">
+          <div class="panel-header">
+            <div>
+              <h2 id="manage-products-heading" class="panel-title">Manage Products</h2>
+              <p class="panel-subtitle">View, edit, or permanently remove products from Firebase.</p>
+            </div>
+            <button type="button" id="refresh-products-btn" class="btn btn-secondary btn-sm">
+              Refresh
+            </button>
+          </div>
+
+          <div class="manage-toolbar">
+            <div style="flex: 1; max-width: 360px;">
+              <label for="admin-search" class="sr-only">Filter products</label>
+              <input
+                type="search"
+                id="admin-search"
+                class="form-control"
+                placeholder="Filter by name or ID..."
+                autocomplete="off"
+              />
+            </div>
+            <span id="admin-product-count" class="form-help" aria-live="polite">Loading...</span>
+          </div>
+
+          <div id="admin-products-state" aria-live="polite"></div>
+
+          <!-- Mobile Card Layout -->
+          <div id="admin-product-cards" class="admin-product-cards"></div>
+
+          <!-- Desktop Table Layout -->
+          <div id="admin-table-wrap" class="admin-table-wrap hidden">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Product</th>
+                  <th>Product ID</th>
+                  <th>Price</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="admin-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Edit Product Modal -->
+  <div id="edit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="edit-modal-title" class="modal-title">Edit Product</h2>
+        <button type="button" id="edit-modal-close" class="modal-close" aria-label="Close edit dialog">&times;</button>
+      </div>
+
+      <form id="edit-product-form" class="product-form" novalidate>
+        <input type="hidden" id="edit-product-id" />
+
+        <div class="product-id-badge" id="edit-id-display">ID: —</div>
+
+        <div class="form-group">
+          <label for="edit-name" class="form-label">Product Name</label>
+          <input type="text" id="edit-name" name="name" class="form-control" required />
+          <span class="form-error hidden" id="edit-name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-price" class="form-label">Price (&#8377; INR)</label>
+          <input type="number" id="edit-price" name="price" class="form-control" min="1" step="0.01" required />
+          <span class="form-error hidden" id="edit-price-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-description" class="form-label">Description</label>
+          <textarea id="edit-description" name="description" rows="4" class="form-control" required></textarea>
+          <span class="form-error hidden" id="edit-description-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="edit-image-url" class="form-label">ImageKit Image URL</label>
+          <input type="url" id="edit-image-url" name="imageUrl" class="form-control" required />
+          <span class="form-error hidden" id="edit-image-url-error"></span>
+        </div>
+
+        <div class="image-preview-box">
+          <img
+            id="edit-image-preview"
+            src="../assets/images/placeholder-product.svg"
+            alt="Edited image preview"
+            class="image-preview-thumb"
+          />
+          <span class="image-preview-text">Preview of updated ImageKit URL</span>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="edit-cancel-btn" class="btn btn-secondary">Cancel</button>
+          <button type="submit" id="edit-save-btn" class="btn btn-primary">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Delete Confirmation Modal -->
+  <div id="delete-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="delete-modal-title" class="modal-title">Delete Product</h2>
+        <button type="button" id="delete-modal-close" class="modal-close" aria-label="Close delete dialog">&times;</button>
+      </div>
+
+      <p style="font-size: 0.95rem; color: var(--color-text-secondary);">
+        Are you sure you want to permanently delete <strong id="delete-product-name" style="color: var(--color-text-dark);"></strong>? This action cannot be undone.
+      </p>
+
+      <div class="modal-footer">
+        <button type="button" id="delete-cancel-btn" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="delete-confirm-btn" class="btn btn-danger-solid">Delete Permanently</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="../js/pages/admin-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login — IT World</title>
+  <meta name="description" content="Admin login for IT World product catalogue management." />
+  <link rel="icon" type="image/svg+xml" href="../assets/logos/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/reset.css" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <link rel="stylesheet" href="../css/pages/admin.css" />
+</head>
+<body class="auth-page">
+  <header class="admin-header">
+    <div class="container admin-header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/logos/logo.svg" alt="IT World Logo" class="brand-logo" width="36" height="36" />
+        <span>IT World</span>
+      </a>
+      <a href="../index.html" class="btn btn-secondary btn-sm">Back to Store</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="card auth-card">
+      <div class="auth-header">
+        <span class="eyebrow">Owner Portal</span>
+        <h1 class="auth-title">Admin Login</h1>
+        <p class="auth-subtitle">Sign in to add, edit, and manage IT World products.</p>
+      </div>
+
+      <div id="login-error-alert" class="alert alert-error hidden" role="alert" style="margin-bottom: 1rem;"></div>
+
+      <form id="admin-login-form" class="auth-form" novalidate>
+        <div class="form-group">
+          <label for="admin-email" class="form-label">Admin Email</label>
+          <input
+            type="email"
+            id="admin-email"
+            name="email"
+            class="form-control"
+            placeholder="admin@example.com"
+            autocomplete="email"
+            required
+          />
+          <span class="form-error hidden" id="admin-email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="admin-password" class="form-label">Password</label>
+          <div class="password-field">
+            <input
+              type="password"
+              id="admin-password"
+              name="password"
+              class="form-control"
+              placeholder="Enter password"
+              autocomplete="current-password"
+              required
+            />
+            <button
+              type="button"
+              id="toggle-password-btn"
+              class="password-toggle-btn"
+              aria-label="Show password"
+            >
+              Show
+            </button>
+          </div>
+          <span class="form-error hidden" id="admin-password-error"></span>
+        </div>
+
+        <button type="submit" id="login-submit-btn" class="btn btn-primary btn-lg btn-block">
+          Sign In
+        </button>
+      </form>
+
+      <div class="auth-footer-links">
+        <a href="../index.html">&larr; Return to IT World Catalogue</a>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="../js/pages/admin-login.js"></script>
+</body>
+</html>

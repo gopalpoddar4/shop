@@ -1,0 +1,49 @@
+/* Mobile-First Responsive Breakpoints */
+
+@media (min-width: 480px) {
+  .brand-tagline {
+    display: block;
+  }
+
+  .product-card-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .toast-container {
+    left: auto;
+    width: 360px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: var(--space-6);
+  }
+
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .desktop-nav {
+    display: flex;
+  }
+
+  .menu-toggle,
+  .mobile-nav {
+    display: none !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
