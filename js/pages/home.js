@@ -113,8 +113,7 @@ function handleSearch() {
   const filtered = allProducts.filter((product) => {
     const nameMatch = product.name.toLowerCase().includes(query);
     const descMatch = product.description.toLowerCase().includes(query);
-    const idMatch = product.id.toLowerCase().includes(query);
-    return nameMatch || descMatch || idMatch;
+    return nameMatch || descMatch;
   });
 
   renderProducts(filtered, searchInput.value.trim());

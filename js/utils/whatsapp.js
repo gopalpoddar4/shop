@@ -1,15 +1,14 @@
-import { formatPrice } from "./formatters.js";
+import { formatPrice, truncateText } from "./formatters.js";
 
 export const WHATSAPP_NUMBER_DISPLAY = "+91-9142812150";
 export const WHATSAPP_NUMBER_DIGITS = "919142812150";
 
 /**
- * Builds an absolute URL to the product details page for a given product ID.
+ * Builds an absolute URL to the shop catalogue page without exposing any internal product IDs.
  * Works cleanly on custom domains, localhost, and GitHub Pages subpaths.
- * @param {string} productId
  * @returns {string}
  */
-export function buildProductDetailsUrl(productId) {
+function buildShopCatalogueUrl() {
   const currentUrl = new URL(window.location.href);
   const path = currentUrl.pathname;
 
@@ -18,28 +17,31 @@ export function buildProductDetailsUrl(productId) {
     baseDir = baseDir.slice(0, -6);
   }
 
-  const target = new URL(`${baseDir}product.html`, currentUrl.origin);
-  target.searchParams.set("id", productId);
-  return target.toString();
+  return new URL(`${baseDir}index.html`, currentUrl.origin).toString();
 }
 
 /**
- * Builds a WhatsApp click-to-chat URL with a pre-filled product order message.
- * @param {{ id: string, name: string, price: number }} product
+ * Builds a WhatsApp click-to-chat URL with a pre-filled customer-friendly enquiry message.
+ * Never includes internal product IDs or ?id= URL parameters.
+ * @param {{ name: string, price: number, description?: string }} product
  * @returns {string}
  */
 export function buildWhatsAppOrderUrl(product) {
-  const productUrl = buildProductDetailsUrl(product.id);
-  const message = [
-    "Hello, I am interested in ordering this product.",
+  const lines = [
+    "Hello Styajit Shop, I am interested in this product:",
     `Product: ${product.name}`,
-    `Price: ${formatPrice(product.price)}`,
-    `Product ID: ${product.id}`,
-    `Product Link: ${productUrl}`,
-    "Please share more details."
-  ].join("\n");
+    `Price: ${formatPrice(product.price)}`
+  ];
 
-  return `https://wa.me/${WHATSAPP_NUMBER_DIGITS}?text=${encodeURIComponent(message)}`;
+  const shortDescription = truncateText(product.description, 160);
+  if (shortDescription) {
+    lines.push(`Description: ${shortDescription}`);
+  }
+
+  lines.push(`Shop Link: ${buildShopCatalogueUrl()}`);
+  lines.push("Please share availability and order details.");
+
+  return `https://wa.me/${WHATSAPP_NUMBER_DIGITS}?text=${encodeURIComponent(lines.join("\n"))}`;
 }
 
 /**
@@ -47,6 +49,6 @@ export function buildWhatsAppOrderUrl(product) {
  * @param {string} [message]
  * @returns {string}
  */
-export function buildWhatsAppGeneralUrl(message = "Hello IT World, I would like to inquire about your products.") {
+export function buildWhatsAppGeneralUrl(message = "Hello Styajit Shop, I would like to inquire about your products.") {
   return `https://wa.me/${WHATSAPP_NUMBER_DIGITS}?text=${encodeURIComponent(message)}`;
 }

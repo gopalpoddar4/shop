@@ -16,7 +16,6 @@ function showLoading() {
     <div class="card product-detail-skeleton" aria-hidden="true">
       <div class="skeleton" style="aspect-ratio: 4/3; border-radius: var(--radius-lg);"></div>
       <div style="display: flex; flex-direction: column; gap: 1rem;">
-        <div class="skeleton" style="height: 24px; width: 35%;"></div>
         <div class="skeleton" style="height: 36px; width: 80%;"></div>
         <div class="skeleton" style="height: 32px; width: 30%;"></div>
         <div class="skeleton" style="height: 16px; width: 100%;"></div>
@@ -74,11 +73,6 @@ function renderProductDetails(product) {
 
   const mediaBox = createElement("div", { className: "product-detail-media" }, [imgEl]);
 
-  const idBadge = createElement("span", {
-    className: "product-id-badge",
-    textContent: `Product ID: ${product.id}`
-  });
-
   const titleEl = createElement("h1", {
     className: "product-detail-title",
     textContent: product.name
@@ -130,11 +124,10 @@ function renderProductDetails(product) {
       <path d="M12 16v-4"></path>
       <path d="M12 8h.01"></path>
     </svg>
-    <span>Clicking <strong>Order on WhatsApp</strong> opens WhatsApp with this product's name, price, and ID pre-filled so you only need to press Send.</span>
+    <span>Clicking <strong>Order on WhatsApp</strong> opens WhatsApp with this product's details pre-filled so you only need to press Send.</span>
   `;
 
   const infoCol = createElement("div", { className: "product-detail-info" }, [
-    idBadge,
     titleEl,
     priceEl,
     createElement("hr", { className: "product-detail-divider" }),
@@ -158,8 +151,8 @@ async function initProductPage() {
 
   if (!productId) {
     showErrorState(
-      "Missing Product ID",
-      "No product was specified in the URL. Please select a product from the catalogue."
+      "Product Not Selected",
+      "No product was selected. Please choose a product from our catalogue."
     );
     return;
   }
@@ -171,7 +164,7 @@ async function initProductPage() {
     if (!product) {
       showErrorState(
         "Product Not Found",
-        "This product may have been removed or the product ID in the link is invalid."
+        "This product may have been removed or the link is no longer valid."
       );
       return;
     }
