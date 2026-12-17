@@ -8,14 +8,16 @@ import { getDatabase } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-
  * configuration from Firebase Console -> Project Settings -> General -> Your apps.
  * Make sure `databaseURL` is included for Firebase Realtime Database.
  */
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT_ID-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyCqB3t9TwqLbNsmdt4AaHGJFyTWCZzhpb0",
+  authDomain: "shop-676d2.firebaseapp.com",
+  databaseURL: "https://shop-676d2-default-rtdb.firebaseio.com",
+  projectId: "shop-676d2",
+  storageBucket: "shop-676d2.firebasestorage.app",
+  messagingSenderId: "665935764564",
+  appId: "1:665935764564:web:5be4b44742f4e2c7e6e1c1",
+  measurementId: "G-00VK7G876X"
 };
 
 /**

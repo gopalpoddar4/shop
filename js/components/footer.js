@@ -13,19 +13,20 @@ export function renderFooter({
   if (!mount) return;
 
   const year = new Date().getFullYear();
-  const whatsappUrl = buildWhatsAppGeneralUrl();
+  const whatsappUrl = buildWhatsAppGeneralUrl(
+    "Hello Styajit Shop, I would like to inquire about your products."
+  );
 
   mount.className = "site-footer";
   mount.innerHTML = `
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="${basePath}/index.html" class="brand">
-            <img src="${basePath}/assets/logos/logo.svg" alt="IT World Logo" class="brand-logo" width="36" height="36" />
-            <span>IT World</span>
+          <a href="${basePath}/index.html" class="brand" aria-label="Styajit Shop Home">
+            <img src="${basePath}/assets/logos/logo.svg" alt="Styajit Shop" class="brand-logo-full" height="40" />
           </a>
           <p class="footer-brand-desc">
-            Your online product catalogue for browsing hardware, accessories, and IT essentials with direct WhatsApp ordering.
+            Everything Your Home Needs, All in One Place. Explore quality utensils, kitchen essentials and everyday household products at Styajit Shop.
           </p>
         </div>
 
@@ -67,7 +68,7 @@ export function renderFooter({
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; ${year} IT World. All rights reserved.</p>
+        <p>&copy; ${year} Styajit Shop. All rights reserved.</p>
         <p>Direct Orders via WhatsApp (${WHATSAPP_NUMBER_DISPLAY})</p>
       </div>
     </div>

@@ -56,7 +56,7 @@ function showErrorState(title, message) {
 
 function renderProductDetails(product) {
   container.innerHTML = "";
-  document.title = `${product.name} — IT World`;
+  document.title = `${product.name} — Styajit Shop`;
   breadcrumbName.textContent = product.name;
 
   const fallbackImg = "./assets/images/placeholder-product.svg";

@@ -1,6 +1,11 @@
 /* Mobile-First Responsive Breakpoints */
 
 @media (min-width: 480px) {
+  .brand-logo-full {
+    height: 40px;
+    max-width: 215px;
+  }
+
   .brand-tagline {
     display: block;
   }

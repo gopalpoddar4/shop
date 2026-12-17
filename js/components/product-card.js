@@ -16,7 +16,7 @@ export function createProductCard(product, basePath = ".") {
   const img = createElement("img", {
     className: "product-card-image",
     src: product.imageUrl || fallbackImg,
-    alt: product.name || "IT World product",
+    alt: product.name || "Styajit Shop product",
     loading: "lazy"
   });
 

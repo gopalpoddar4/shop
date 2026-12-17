@@ -3,9 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IT World — Product Catalogue</title>
-  <meta name="description" content="Browse the IT World online product catalogue and place orders directly via WhatsApp." />
-  <link rel="icon" type="image/svg+xml" href="./assets/logos/logo.svg" />
+  <title>Styajit Shop — Everything Your Home Needs, All in One Place</title>
+  <meta name="description" content="Explore quality utensils, kitchen essentials and everyday household products at Styajit Shop. Browse our catalogue and order directly on WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Styajit Shop — Everything Your Home Needs, All in One Place" />
+  <meta property="og:description" content="Explore quality utensils, kitchen essentials and everyday household products at Styajit Shop. Order conveniently through WhatsApp." />
+  <link rel="icon" type="image/svg+xml" href="./assets/logos/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -23,12 +26,12 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-content">
-          <span class="eyebrow">IT World Storefront</span>
+          <span class="eyebrow">Everything Your Home Needs, All in One Place.</span>
           <h1 class="hero-title">
-            Modern Tech &amp; IT Gear, <span>Ordered in One Tap</span>
+            Discover <span>Everyday Essentials</span> for Your Home
           </h1>
           <p class="hero-description">
-            Explore our live product catalogue, inspect detailed specifications, and connect directly with IT World on WhatsApp to confirm availability and place your order.
+            Browse our collection of useful household products, kitchen essentials and quality utensils. Find what you need and order conveniently through WhatsApp.
           </p>
           <div class="hero-actions">
             <a href="#catalog" class="btn btn-primary btn-lg">Browse Products</a>
@@ -40,13 +43,27 @@
           <div class="highlight-card">
             <div class="highlight-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
               </svg>
             </div>
             <div>
-              <h2 class="highlight-title">Live Searchable Catalogue</h2>
-              <p class="highlight-text">Quickly filter products by name or keyword in real time.</p>
+              <h2 class="highlight-title">Kitchenware &amp; Utensils</h2>
+              <p class="highlight-text">Practical cookware, dinnerware, storage containers, and daily-use kitchen items.</p>
+            </div>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h2 class="highlight-title">Everyday Household Essentials</h2>
+              <p class="highlight-text">Reliable general store items chosen for everyday family convenience and value.</p>
             </div>
           </div>
 
@@ -57,22 +74,8 @@
               </svg>
             </div>
             <div>
-              <h2 class="highlight-title">Instant WhatsApp Ordering</h2>
-              <p class="highlight-text">Product details, price, and ID are pre-filled automatically.</p>
-            </div>
-          </div>
-
-          <div class="highlight-card">
-            <div class="highlight-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-                <line x1="8" y1="21" x2="16" y2="21"></line>
-                <line x1="12" y1="17" x2="12" y2="21"></line>
-              </svg>
-            </div>
-            <div>
-              <h2 class="highlight-title">Clear Product Details</h2>
-              <p class="highlight-text">View high-resolution imagery and full descriptions before ordering.</p>
+              <h2 class="highlight-title">Easy WhatsApp Ordering</h2>
+              <p class="highlight-text">Product name, price, and item ID are pre-filled so you can order in seconds.</p>
             </div>
           </div>
         </div>
@@ -82,8 +85,8 @@
     <section id="catalog" class="section" aria-labelledby="catalog-heading">
       <div class="container">
         <div class="section-header">
-          <h2 id="catalog-heading" class="section-title">Product Catalogue</h2>
-          <p class="section-subtitle">Browse available items from IT World and order directly via WhatsApp.</p>
+          <h2 id="catalog-heading" class="section-title">Shop Our Household &amp; Kitchen Catalogue</h2>
+          <p class="section-subtitle">Explore quality utensils, kitchen essentials and everyday household products at Styajit Shop.</p>
         </div>
 
         <div class="catalog-toolbar">
@@ -97,7 +100,7 @@
               type="search"
               id="product-search"
               class="form-control search-input"
-              placeholder="Search products by name or description..."
+              placeholder="Search utensils, cookware, containers, or household items..."
               autocomplete="off"
             />
             <button

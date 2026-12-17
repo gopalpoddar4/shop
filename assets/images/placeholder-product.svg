@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none" role="img" aria-label="Product image unavailable">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none" role="img" aria-label="Styajit Shop product image unavailable">
   <rect width="600" height="450" fill="#F1F5F9"/>
-  <rect x="220" y="135" width="160" height="130" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
-  <path d="M250 230L285 190L315 220L335 200L355 230H250Z" fill="#DBEAFE" stroke="#4285F4" stroke-width="2" stroke-linejoin="round"/>
-  <circle cx="272" cy="172" r="10" fill="#93C5FD"/>
-  <text x="300" y="305" text-anchor="middle" fill="#6B7280" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="500">IT World Product Image</text>
+  <rect x="220" y="130" width="160" height="135" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <path d="M276 182V172C276 158.75 286.75 148 300 148C313.25 148 324 158.75 324 172V182" stroke="#4285F4" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M258 182H342C345.5 182 348.2 185 347.8 188.5L342.4 236.5C341.8 242 337.1 246 331.5 246H268.5C262.9 246 258.2 242 257.6 236.5L252.2 188.5C251.8 185 254.5 182 258 182Z" fill="#EFF6FF" stroke="#4285F4" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M280 206C285 214 292 218 300 218C308 218 315 214 320 206" stroke="#4285F4" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="300" y="305" text-anchor="middle" fill="#6B7280" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Styajit Shop Product Image</text>
 </svg>

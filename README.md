@@ -1,14 +1,16 @@
-# IT World — Multi-Page E-Commerce Catalogue
+# Styajit Shop — General Store & Household Catalogue
 
-A modern, mobile-first, multi-page e-commerce catalogue website for **IT World**, built with HTML5, CSS3, Vanilla JavaScript (ES Modules), Firebase Realtime Database (modular SDK), and ImageKit manual image URLs. Designed to be hosted directly on GitHub Pages without any build step or frontend framework.
+> **Everything Your Home Needs, All in One Place.**
+
+A modern, mobile-first, multi-page retail catalogue website for **Styajit Shop** (kitchenware, utensils, and everyday household essentials), built with HTML5, CSS3, Vanilla JavaScript (ES Modules), Firebase Realtime Database (modular SDK), and ImageKit manual image URLs. Designed to be hosted directly on GitHub Pages without any build step or frontend framework.
 
 ## Project Structure
 
 ```text
 shop/
-├── index.html                 # Home & searchable product catalogue
+├── index.html                 # Home & searchable household product catalogue
 ├── product.html               # Product details page (?id=PRODUCT_ID)
-├── about.html                 # About Us page
+├── about.html               # About Styajit Shop
 ├── contact.html               # Contact Us page & WhatsApp inquiry form
 ├── admin/
 │   ├── login.html             # Admin login page
@@ -30,8 +32,8 @@ shop/
 │   ├── utils/                 # Formatters, validators, WhatsApp URL builder, DOM helpers
 │   └── pages/                 # Page controllers
 └── assets/
-    ├── images/                # Placeholder SVG
-    └── logos/                 # IT World SVG logo
+    ├── images/                # Retail product placeholder SVG
+    └── logos/                 # Styajit Shop logo & favicon SVGs
 ```
 
 ## Setup Instructions

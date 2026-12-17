@@ -69,7 +69,7 @@ function renderProducts(products, query = "") {
     catalogCount.textContent = "0 products available";
     showStateBox({
       title: "No Products Yet",
-      message: "Products added from the Admin Dashboard will appear here automatically."
+      message: "Our household and kitchen product catalogue is being updated. Please check back soon or message us on WhatsApp."
     });
     return;
   }

@@ -8,7 +8,7 @@ renderFooter({ basePath: "." });
 const directWhatsappLink = document.getElementById("direct-whatsapp-link");
 if (directWhatsappLink) {
   directWhatsappLink.href = buildWhatsAppGeneralUrl(
-    "Hello IT World, I would like to ask a question about your products."
+    "Hello Styajit Shop, I would like to ask a question about your products."
   );
 }
 
@@ -58,7 +58,7 @@ if (form) {
     if (!isValid) return;
 
     const lines = [
-      "Hello IT World,",
+      "Hello Styajit Shop,",
       `Name: ${name}`,
       ...(subject ? [`Topic: ${subject}`] : []),
       `Message: ${message}`

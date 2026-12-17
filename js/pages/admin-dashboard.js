@@ -150,7 +150,7 @@ function renderProductsList() {
   if (allProducts.length === 0) {
     showState({
       title: "No Products Added Yet",
-      message: "Use the Add Product form to publish your first product to IT World."
+      message: "Use the Add Product form to publish your first product to Styajit Shop."
     });
     return;
   }

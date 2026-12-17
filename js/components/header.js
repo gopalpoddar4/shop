@@ -40,12 +40,8 @@ export function renderHeader({
   mount.className = "site-header";
   mount.innerHTML = `
     <div class="container header-inner">
-      <a href="${basePath}/index.html" class="brand" aria-label="IT World Home">
-        <img src="${basePath}/assets/logos/logo.svg" alt="IT World Logo" class="brand-logo" width="36" height="36" />
-        <div>
-          <div>IT World</div>
-          <div class="brand-tagline">Tech &amp; Electronics Catalogue</div>
-        </div>
+      <a href="${basePath}/index.html" class="brand" aria-label="Styajit Shop Home">
+        <img src="${basePath}/assets/logos/logo.svg" alt="Styajit Shop" class="brand-logo-full" height="40" />
       </a>
 
       <nav class="desktop-nav" aria-label="Primary Navigation">

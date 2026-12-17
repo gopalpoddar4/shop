@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="styajit-bag-bg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="10" fill="url(#styajit-bag-bg)"/>
+  <!-- Shopping Bag Handle -->
+  <path d="M15.2 15V12.8C15.2 10.15 17.35 8 20 8C22.65 8 24.8 10.15 24.8 12.8V15" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Shopping Bag Body -->
+  <path d="M11.2 15H28.8C29.55 15 30.15 15.65 30.08 16.4L28.95 28.6C28.83 29.96 27.69 31 26.32 31H13.68C12.31 31 11.17 29.96 11.05 28.6L9.92 16.4C9.85 15.65 10.45 15 11.2 15Z" fill="#FFFFFF" fill-opacity="0.16" stroke="#FFFFFF" stroke-width="2.1" stroke-linejoin="round"/>
+  <!-- Retail Basket Accent -->
+  <path d="M15.5 20.5C16.6 22.3 18.2 23.2 20 23.2C21.8 23.2 23.4 22.3 24.5 20.5" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/>
+</svg>

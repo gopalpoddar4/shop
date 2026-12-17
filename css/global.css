@@ -96,6 +96,13 @@
   border-radius: var(--radius-md);
 }
 
+.brand-logo-full {
+  height: 36px;
+  width: auto;
+  max-width: 185px;
+  display: block;
+}
+
 .brand-tagline {
   display: none;
   font-size: 0.72rem;
